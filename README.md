@@ -12,6 +12,19 @@ This project emphasizes modularity (e.g., separating models from storage for eas
 
 ---
 
+## Table of Contents
+
+- [Installation](#installation)
+- [How to Start and Use the Console](#how-to-start-and-use-the-console)
+- [Features](#features)
+- [Tech Stack](#tech-stack)
+- [Project Structure](#project-structure)
+- [Contributing](#contributing)
+- [License](#license)
+- [Author](#author)
+
+---
+
 ## Installation
 
 1. Clone the repository:
